@@ -1,0 +1,90 @@
+Test Case ID,Module,Scenario,Feature file,Cucumber,Note,Manual result (Excel)
+SU-001,Signup,Verify Signup popup,01_Signup.feature,Automated,"Automated part: popup and +91 country code. reCAPTCHA, Terms and Close option stay manual.",Pass
+SU-002,Signup,Verify mobile number field,01_Signup.feature,Automated,,Pass
+SU-003,Signup,Verify valid 10-digit mobile number,01_Signup.feature,Automated,Automated part: 10-digit number is accepted. Completing reCAPTCHA and checking Continue stays manual.,Pass
+SU-004,Signup,Verify mobile number less than 10 digits,01_Signup.feature,Automated,,Pass
+SU-005,Signup,Verify mobile field accepts only digits,01_Signup.feature,Automated,,Pass
+SU-006,Signup,Verify maximum mobile number length,01_Signup.feature,Automated,,Pass
+SU-007,Signup,Verify reCAPTCHA and Continue,01_Signup.feature,Manual,"Needs a real OTP / reCAPTCHA, which cannot be automated.",Pass
+SU-008,Signup,Verify OTP screen,01_Signup.feature,Manual,"Needs a real OTP / reCAPTCHA, which cannot be automated.",Pass
+SU-009,Signup,Verify incorrect OTP,01_Signup.feature,Manual,"Needs a real OTP / reCAPTCHA, which cannot be automated.",Pass
+SU-010,Signup,Verify OTP retry/resend,01_Signup.feature,Manual,"Needs a real OTP / reCAPTCHA, which cannot be automated.",Pass
+SU-011,Signup,Verify OTP retry limit,01_Signup.feature,Manual,"Needs a real OTP / reCAPTCHA, which cannot be automated.",Pass
+SU-012,Signup,Verify Edit mobile number,01_Signup.feature,Manual,"Needs a real OTP / reCAPTCHA, which cannot be automated.",Pass
+SU-013,Signup,Verify changing mobile number after Edit,01_Signup.feature,Manual,"Needs a real OTP / reCAPTCHA, which cannot be automated.",Pass
+SU-014,Signup,Verify Passkey authentication,01_Signup.feature,Automated,Automated part: the Face ID/fingerprint option is present. The OS passkey prompt itself stays manual.,Pass
+SU-015,Signup,Verify phone/tablet Passkey flow,01_Signup.feature,Manual,Needs a physical phone/tablet and QR scan.,Pass
+SU-016,Signup,Verify Google Sign-In,01_Signup.feature,Automated,Automated part: the Google option is present. Google account selection and sign-in stay manual.,Pass
+LG-001,Login,Verify Login popup,02_Login.feature,Automated,,Pass
+LG-002,Login,Verify login using mobile and OTP,02_Login.feature,Manual,"Needs a real OTP / reCAPTCHA, which cannot be automated.",Pass
+LG-003,Login,Verify login with invalid OTP,02_Login.feature,Manual,"Needs a real OTP / reCAPTCHA, which cannot be automated.",Pass
+LG-004,Login,Verify Google login,02_Login.feature,Automated,Automated part: the Google option is present. Google authentication stays manual.,Pass
+LG-005,Login,Verify Passkey login,02_Login.feature,Automated,Automated part: the passkey option is present. Passkey verification stays manual.,Pass
+TR-001,Book a Seat,Open redRail train booking page,03_BookSeat.feature,Automated,,Pass
+TR-002,Book a Seat,Verify From field,03_BookSeat.feature,Automated,,Pass
+TR-003,Book a Seat,Verify To field,03_BookSeat.feature,Automated,,Pass
+TR-004,Book a Seat,Verify Swap control,03_BookSeat.feature,Automated,,Pass
+TR-005,Book a Seat,Verify journey date selection,03_BookSeat.feature,Automated,,Pass
+TR-006,Book a Seat,Search trains with valid inputs,03_BookSeat.feature,Automated,,Pass
+TR-007,Book a Seat,Search with same source and destination,03_BookSeat.feature,Automated,,Not Executed
+TR-008,Book a Seat,Search without source,03_BookSeat.feature,Automated,,Not Executed
+TR-009,Book a Seat,Search without destination,03_BookSeat.feature,Automated,,Not Executed
+TR-010,Book a Seat,Search without journey date,03_BookSeat.feature,Manual,"Locator for a blank/cleared journey date is not available yet. Inspect the date control, then automate.",Not Executed
+TR-011,Book a Seat,Verify train result details,03_BookSeat.feature,Automated,"Automated part: schedule times and travel classes. Name/number, duration, availability and fare are covered by TR-014 and TR-015 or stay manual.",Pass
+TR-012,Book a Seat,Verify class selection,03_BookSeat.feature,Automated,,Pass
+TR-013,Book a Seat,Verify unavailable class,03_BookSeat.feature,Manual,Depends on live data: only appears for eligible trains/classes.,Pass
+TR-014,Book a Seat,Verify seat availability status,03_BookSeat.feature,Automated,Automated part: an availability badge is shown. Checking each status value (AVL/RAC/WL) stays manual.,Pass
+TR-015,Book a Seat,Verify fare display,03_BookSeat.feature,Automated,,Pass
+TR-016,Book a Seat,Verify connecting train option,03_BookSeat.feature,Manual,Depends on live data: only appears for eligible trains/classes.,Pass
+TR-017,Book a Seat,Verify Confirm feature,03_BookSeat.feature,Manual,Depends on live data: only appears for eligible trains/classes.,Pass
+TR-018,Book a Seat,Verify Free Cancellation availability,03_BookSeat.feature,Manual,Depends on live data: only appears for eligible trains/classes.,Pass
+BK-001,Book a Seat,Select train for booking,03_BookSeat.feature,Automated,May need a logged-in user on the live site; see the project notes.,Pass
+BK-002,Book a Seat,Verify passenger details section,03_BookSeat.feature,Automated,,Not Executed
+BK-003,Book a Seat,Enter valid passenger details,03_BookSeat.feature,Manual,"Passenger/summary locators for this check are not available yet. Inspect the page, then automate.",Not Executed
+BK-004,Book a Seat,Validate mandatory passenger fields,03_BookSeat.feature,Automated,,Not Executed
+BK-005,Book a Seat,Verify normal booking passenger limit,03_BookSeat.feature,Manual,Needs adding up to 7 passengers and (for Tatkal) an eligible train. Locators not available yet.,Pass
+BK-006,Book a Seat,Verify Tatkal passenger limit,03_BookSeat.feature,Manual,Needs adding up to 7 passengers and (for Tatkal) an eligible train. Locators not available yet.,Pass
+BK-007,Book a Seat,Verify seat/berth preference,03_BookSeat.feature,Manual,"Passenger/summary locators for this check are not available yet. Inspect the page, then automate.",Not Executed
+BK-008,Book a Seat,Verify contact details,03_BookSeat.feature,Manual,"Passenger/summary locators for this check are not available yet. Inspect the page, then automate.",Not Executed
+BK-009,Book a Seat,Validate invalid email,03_BookSeat.feature,Automated,,Not Executed
+BK-010,Book a Seat,Verify Free Cancellation option,03_BookSeat.feature,Manual,Depends on eligible train/booking options on the live site.,Pass
+BK-011,Book a Seat,Verify Alternate Trip option,03_BookSeat.feature,Manual,Depends on eligible train/booking options on the live site.,Pass
+BK-012,Book a Seat,Verify booking summary,03_BookSeat.feature,Manual,"Passenger/summary locators for this check are not available yet. Inspect the page, then automate.",Not Executed
+BK-013,Book a Seat,Verify payment amount,03_BookSeat.feature,Manual,Payment / IRCTC / real booking. Never automated by design.,Not Executed
+BK-014,Book a Seat,Verify payment methods,03_BookSeat.feature,Manual,Payment / IRCTC / real booking. Never automated by design.,Not Executed
+BK-015,Book a Seat,Handle payment failure,03_BookSeat.feature,Manual,Payment / IRCTC / real booking. Never automated by design.,Not Executed
+BK-016,Book a Seat,Verify IRCTC credential handoff,03_BookSeat.feature,Manual,Payment / IRCTC / real booking. Never automated by design.,Pass
+BK-017,Book a Seat,Verify IRCTC confirmation,03_BookSeat.feature,Manual,Payment / IRCTC / real booking. Never automated by design.,Not Executed
+BK-018,Book a Seat,Verify booking confirmation,03_BookSeat.feature,Manual,Payment / IRCTC / real booking. Never automated by design.,Not Executed
+BK-019,Book a Seat,Verify ticket communication,03_BookSeat.feature,Manual,Payment / IRCTC / real booking. Never automated by design.,Not Executed
+PNR-001,Book a Seat,Open PNR status page,03_BookSeat.feature,Automated,,Pass
+PNR-002,Book a Seat,Check valid PNR,03_BookSeat.feature,Manual,"Needs a real, current PNR (CNF / RAC / WL) to see a result.",Pass
+PNR-003,Book a Seat,Validate short PNR,03_BookSeat.feature,Automated,,Not Executed
+PNR-004,Book a Seat,Validate non-numeric PNR,03_BookSeat.feature,Automated,,Not Executed
+PNR-005,Book a Seat,Verify PNR result details,03_BookSeat.feature,Manual,"Needs a real, current PNR (CNF / RAC / WL) to see a result.",Pass
+PNR-006,Book a Seat,Verify CNF status,03_BookSeat.feature,Manual,"Needs a real, current PNR (CNF / RAC / WL) to see a result.",Pass
+PNR-007,Book a Seat,Verify RAC/WL status,03_BookSeat.feature,Manual,"Needs a real, current PNR (CNF / RAC / WL) to see a result.",Pass
+PNR-008,Book a Seat,Open My Bookings,03_BookSeat.feature,Manual,Needs a logged-in account with an existing booking.,Not Executed
+PNR-009,Book a Seat,Verify train cancellation,03_BookSeat.feature,Manual,Needs a logged-in account with an existing booking.,Not Executed
+PNR-010,Book a Seat,Verify modification restriction,03_BookSeat.feature,Manual,Needs a logged-in account with an existing booking.,Pass
+ST-001,Train Running Status,Open Live Train Status,04_TrainRunningStatus.feature,Automated,,Pass
+ST-002,Train Running Status,Check status using train number,04_TrainRunningStatus.feature,Automated,,Pass
+ST-003,Train Running Status,Check status using train name,04_TrainRunningStatus.feature,Automated,,Pass
+ST-004,Train Running Status,Check status with optional station,04_TrainRunningStatus.feature,Automated,,Pass
+ST-005,Train Running Status,Invalid train number,04_TrainRunningStatus.feature,Automated,Automated part: no timeline for an invalid train. The exact no-result message text is not asserted.,Not Executed
+ST-006,Train Running Status,Blank train input,04_TrainRunningStatus.feature,Automated,,Not Executed
+ST-007,Train Running Status,Verify journey date/day,04_TrainRunningStatus.feature,Manual,Live data check; locators for this field are not available yet.,Pass
+ST-008,Train Running Status,Verify departure and station details,04_TrainRunningStatus.feature,Automated,Automated part: station-by-station timeline. The starting departure time stays manual.,Pass
+ST-009,Train Running Status,Verify ETA/ETD,04_TrainRunningStatus.feature,Manual,Live data check; locators for this field are not available yet.,Pass
+ST-010,Train Running Status,Verify delay information,04_TrainRunningStatus.feature,Manual,Live data check; locators for this field are not available yet.,Pass
+ST-011,Train Running Status,Verify platform number,04_TrainRunningStatus.feature,Manual,Live data check; locators for this field are not available yet.,Pass
+ST-012,Train Running Status,Verify distance information,04_TrainRunningStatus.feature,Manual,Live data check; locators for this field are not available yet.,Pass
+FL-001,Flows,Overall Signup flow,05_Flows.feature,Manual,"Needs a real OTP / reCAPTCHA, which cannot be automated.",Not Executed
+FL-002,Flows,Overall Login flow,05_Flows.feature,Manual,"Needs a real OTP / reCAPTCHA, which cannot be automated.",Not Executed
+FL-003,Flows,Train booking navigation flow,05_Flows.feature,Automated,,Not Executed
+FL-004,Flows,Train booking to passenger flow,05_Flows.feature,Automated,,Not Executed
+FL-005,Flows,Train booking to confirmation flow,05_Flows.feature,Manual,Payment / IRCTC / real booking. Never automated by design.,Not Executed
+FL-006,Flows,Train running status flow,05_Flows.feature,Automated,,Not Executed
+FL-007,Flows,Navigation between assigned railway features,05_Flows.feature,Automated,,Not Executed
+FL-008,Flows,Back navigation flow,05_Flows.feature,Automated,,Not Executed
+AIM,Flows,"Book a seat up to payment, then check train status",05_Flows.feature,Automated,Extra end-to-end scenario; stops before payment.,n/a

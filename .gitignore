@@ -1,0 +1,23 @@
+
+# Maven generated files
+target/
+
+# Test execution reports
+test-output/
+surefire-reports/
+
+# Eclipse IDE files
+.settings/
+.classpath
+.project
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
